@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bhagavatam and Medicine Notes</title>
+    <meta name="description" content="A modern study notebook connecting Srimad Bhagavatam concepts with medicine, embryology, anatomy, and scientific reflection.">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">Bhagavatam x Medicine</a>
+      <nav aria-label="Primary navigation">
+        <a href="#topics" data-i18n="nav.topics" data-en="Topics">Topics</a>
+        <a href="#method" data-i18n="nav.method" data-en="Method">Method</a>
+        <button class="language-toggle" type="button" data-language-toggle aria-pressed="false">ಕನ್ನಡ</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero__image">
+          <img src="assets/bhagavatam-medicine-hero.png" alt="Open scripture, stethoscope, and embryology diagram on a study desk">
+        </div>
+        <div class="hero__content">
+          <p class="eyebrow" data-i18n="index.eyebrow" data-en="A doctor-anatomist's Bhagavatam notebook">A doctor-anatomist's Bhagavatam notebook</p>
+          <h1 data-i18n="index.heroTitle" data-en="Where sacred cosmology meets embryological precision.">Where sacred cosmology meets embryological precision.</h1>
+          <p data-i18n="index.heroBody" data-en="Notes for studying the Srimad Bhagavatam through slokas, videos, anatomy, embryology, and research-minded comparison. Each topic keeps the spiritual metaphor luminous and the scientific claim disciplined.">
+            Notes for studying the Srimad Bhagavatam through slokas, videos, anatomy,
+            embryology, and research-minded comparison. Each topic keeps the spiritual
+            metaphor luminous and the scientific claim disciplined.
+          </p>
+          <div class="hero__actions">
+            <a class="button" href="#topics" data-i18n="index.explore" data-en="Explore Topics">Explore Topics</a>
+            <a class="button button--quiet" href="#method" data-i18n="index.methodButton" data-en="Study Method">Study Method</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro-band" id="method">
+        <div>
+          <p class="eyebrow" data-i18n="index.methodEyebrow" data-en="Editorial method">Editorial method</p>
+          <h2 data-i18n="index.methodTitle" data-en="Parallel, not conflation.">Parallel, not conflation.</h2>
+        </div>
+        <p data-i18n="index.methodBody" data-en="The notes are written as contemplative correlations: Bhagavatam imagery, Sanskrit terms, and Puranic cosmology are placed beside medical embryology to sharpen observation, not to flatten one discipline into the other.">
+          The notes are written as contemplative correlations: Bhagavatam imagery,
+          Sanskrit terms, and Puranic cosmology are placed beside medical embryology
+          to sharpen observation, not to flatten one discipline into the other.
+        </p>
+      </section>
+
+      <section class="topics-section" id="topics">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="index.topicEyebrow" data-en="Auto-updating index">Auto-updating index</p>
+          <h2 data-i18n="index.topicTitle" data-en="Topics">Topics</h2>
+          <p data-i18n-html="index.topicBody" data-en-html="Add a new entry to <code>scripts/topics.js</code> when a topic page is created; this index updates itself.">Add a new entry to <code>scripts/topics.js</code> when a topic page is created; this index updates itself.</p>
+        </div>
+        <div class="topic-grid" data-topic-index></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p data-i18n="footer.title" data-en="Bhagavatam and Medicine Notes">Bhagavatam and Medicine Notes</p>
+      <p data-i18n="footer.subtitle" data-en="For study, reflection, and scientific dialogue.">For study, reflection, and scientific dialogue.</p>
+    </footer>
+
+    <script src="scripts/topics.js"></script>
+    <script src="scripts/i18n.js"></script>
+    <script src="scripts/site.js"></script>
+  </body>
+</html>

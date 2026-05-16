@@ -1,0 +1,35 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Angiogenesis and Bhagavata cosmology comparison</title>
+  <desc id="desc">A scientific and symbolic diagram comparing vascular lumen formation in the connecting stalk with the lotus stalk in Bhagavata cosmology.</desc>
+  <rect width="1200" height="760" rx="36" fill="#F7F1E6"/>
+  <rect x="54" y="54" width="1092" height="652" rx="26" fill="#FFFDF8" stroke="#D8C8A8" stroke-width="2"/>
+  <path d="M600 118C736 117 852 193 905 305C802 334 712 399 656 489C637 522 620 559 600 599C580 559 563 522 544 489C488 399 398 334 295 305C348 193 464 117 600 118Z" fill="#F3DDB5"/>
+  <path d="M600 622C600 490 600 361 600 184" stroke="#9C2F3C" stroke-width="24" stroke-linecap="round"/>
+  <path d="M600 622C600 490 600 361 600 184" stroke="#FDF7EA" stroke-width="10" stroke-linecap="round"/>
+  <path d="M600 214C512 252 436 306 377 382" stroke="#236B69" stroke-width="12" stroke-linecap="round"/>
+  <path d="M600 214C688 252 764 306 823 382" stroke="#236B69" stroke-width="12" stroke-linecap="round"/>
+  <path d="M600 332C520 371 456 423 409 489" stroke="#4E8F84" stroke-width="9" stroke-linecap="round"/>
+  <path d="M600 332C680 371 744 423 791 489" stroke="#4E8F84" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="377" cy="382" r="18" fill="#B83A48"/>
+  <circle cx="823" cy="382" r="18" fill="#B83A48"/>
+  <circle cx="409" cy="489" r="15" fill="#B83A48"/>
+  <circle cx="791" cy="489" r="15" fill="#B83A48"/>
+  <circle cx="600" cy="184" r="58" fill="#D9AA4D"/>
+  <path d="M555 162C580 126 620 126 645 162C625 154 575 154 555 162Z" fill="#FFF5DC"/>
+  <path d="M542 195C568 174 632 174 658 195C625 218 575 218 542 195Z" fill="#FFF5DC"/>
+  <text x="122" y="142" fill="#173E43" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700">Connecting stalk</text>
+  <text x="122" y="184" fill="#4E5E5C" font-family="Arial, sans-serif" font-size="22">Extraembryonic mesoderm organizes into vascular channels</text>
+  <text x="704" y="142" fill="#173E43" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700">Padma-nala</text>
+  <text x="704" y="184" fill="#4E5E5C" font-family="Arial, sans-serif" font-size="22">Lotus stalk as conduit from source to manifest creation</text>
+  <g font-family="Arial, sans-serif" font-size="20" fill="#283A3A">
+    <rect x="113" y="555" width="256" height="76" rx="16" fill="#E7F1EE" stroke="#A7C9C1"/>
+    <text x="140" y="585">Hemangioblasts</text>
+    <text x="140" y="613" fill="#63706E" font-size="17">blood islands</text>
+    <rect x="472" y="555" width="256" height="76" rx="16" fill="#F7EBDD" stroke="#D9B983"/>
+    <text x="500" y="585">Lumen formation</text>
+    <text x="500" y="613" fill="#6E6355" font-size="17">hollow channel</text>
+    <rect x="831" y="555" width="256" height="76" rx="16" fill="#E8EDF5" stroke="#A9BBD7"/>
+    <text x="858" y="585">Kala / signaling</text>
+    <text x="858" y="613" fill="#5F6876" font-size="17">directed organization</text>
+  </g>
+</svg>
